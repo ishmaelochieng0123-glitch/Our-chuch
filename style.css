@@ -1,0 +1,301 @@
+body{
+  background:linear-gradient(90deg, rgba(19, 209, 66, 0.85), rgba(13, 9, 247, 0.3)), center/cover;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:  1rem 5%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: green;
+  cursor: pointer;
+}
+.logo:hover{
+    color: olive;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color:  green;
+  font-weight: 500;
+}
+.nav-links a:hover{
+    color:  blue;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    color: #075985;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+/* HERO */
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: yellow;
+     box-shadow: 0 2px 4px 5px rgba(0,0,0,0.1);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: Green;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: green;
+    color: brown;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: olive;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    color: #075985;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #666;
+}
+
+/* ABOUT */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    line-height: 1.8;
+}
+
+.about-content h3 {
+    color: #075985;
+    margin-bottom: 15px;
+}
+
+.about-card {
+
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* RIGHTS */
+
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.services-card {
+
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.services-card:hover {
+    transform: translateY(-8px);
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.services-card h3 {
+    color: #075985;
+    margin-bottom: 12px;
+}
+
+.-card p {
+    line-height: 1.6;
+    color: #666;
+}
+
+/* PROTECTION */
+.protection-content {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.protection-content h3 {
+    color: #075985;
+    margin: 20px 0 10px;
+}
+
+.protection-content ul {
+    padding-left: 25px;
+}
+
+.help-box {
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.help-box h2 {
+    font-size: 45px;
+    color: #facc15;
+}
+
+/* LAWS */
+
+.laws-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.laws-content div {
+
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.laws-content h3 {
+    color: #075985;
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+.contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.contact textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact button {
+    width: 170px;
+}
+
+#response {
+    color: #087c45;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #facc15;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .rights-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content,
+    .laws-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+}
